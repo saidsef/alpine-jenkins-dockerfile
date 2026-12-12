@@ -1,0 +1,45 @@
+site_name: Alpine Jenkins
+site_description: Jenkins controller image with plugins, a startup script and a Prometheus JMX exporter
+repo_url: https://github.com/saidsef/alpine-jenkins-dockerfile
+edit_uri: edit/main/docs/
+strict: true
+
+validation:
+  omitted_files: warn
+  absolute_links: warn
+  unrecognized_links: warn
+  anchors: warn
+
+theme:
+  name: material
+  features:
+    - content.code.copy
+    - navigation.footer
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Configuration: configuration.md
+  - Metrics and tracing: metrics.md
+  - MCP server: mcp-server.md
+  - Troubleshooting: troubleshooting.md

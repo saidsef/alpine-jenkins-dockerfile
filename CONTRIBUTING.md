@@ -7,7 +7,7 @@ Please note we have a code of conduct, please follow it in all your interactions
 ## Pull Request Process
 
 1. Ensure any install or build dependencies are removed before the end of the layer when doing a build.
-2. Update the README.md with details of changes to the interface, this includes new environment variables, exposed ports, useful file locations and container parameters.
+2. Update the page under `docs/` that covers any change to the interface, such as new environment variables, exposed ports, volumes, useful file locations and container parameters. Build the site with `mkdocs build`, using the packages that `.readthedocs.yaml` installs, and fix every warning, because Read the Docs builds in strict mode.
 3. Increase the version numbers is managed by the GitHub Actions CI workflow `tagging.yml`
 4. You may merge the Pull Request in once you have the sign-off of from the project team, or if you do not have permission to do that, you may request a reviewer to merge it for you.
 
